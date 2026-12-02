@@ -1,0 +1,14 @@
+{
+  "name": "jkelio-tools",
+  "description": "Small Claude Code plugins by jKelio",
+  "owner": {
+    "name": "jKelio"
+  },
+  "plugins": [
+    {
+      "name": "session-journal",
+      "source": "./plugins/session-journal",
+      "description": "Archive Claude Code sessions automatically and turn them into a daily work log"
+    }
+  ]
+}

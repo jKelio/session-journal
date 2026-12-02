@@ -1,0 +1,26 @@
+{
+  "name": "session-journal",
+  "displayName": "Session Journal",
+  "version": "0.1.0",
+  "description": "Archive Claude Code session transcripts automatically and turn them into a daily work log",
+  "author": {
+    "name": "jKelio"
+  },
+  "homepage": "https://github.com/jKelio/session-journal",
+  "repository": "https://github.com/jKelio/session-journal",
+  "keywords": ["worklog", "journal", "transcripts", "hooks"],
+  "userConfig": {
+    "worklog_dir": {
+      "type": "directory",
+      "title": "Worklog directory",
+      "description": "Where session transcripts and daily summaries are stored. Ideally a git repository (see scripts/init-worklog.sh).",
+      "default": "~/claude-worklog"
+    },
+    "summary_language": {
+      "type": "string",
+      "title": "Summary language",
+      "description": "Language of the generated daily summaries, e.g. English or German",
+      "default": "English"
+    }
+  }
+}
